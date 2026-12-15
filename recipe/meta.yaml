@@ -3,7 +3,7 @@
 
 package:
   name: r-redcapr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a156d7bb368b1175a8154b167e4059e09e51d3838d612739388f72c08f81d52f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
